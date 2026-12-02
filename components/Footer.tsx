@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 
 const officialLinks = [
   { href: 'https://www.arbeitsschutz.nrw.de/', label: 'Arbeitsschutzverwaltung NRW (offiziell)' },
@@ -11,8 +11,8 @@ const relatedSites = [
   { href: 'https://arbeitssicherheit.nrw', label: 'arbeitssicherheit.nrw – FaSi & Betreuung' },
   { href: 'https://sigeko.koeln', label: 'sigeko.koeln – SiGeKo Baustellen' },
   { href: 'https://brandschutzkoeln.com', label: 'brandschutzkoeln.com – Brandschutz' },
-  { href: 'https://arbeitssicherheitkoeln.de', label: 'arbeitssicherheitkoeln.de – Köln' },
-  { href: 'https://www.handsplus.de/', label: 'handsplus.de – Alle Leistungen' },
+  { href: 'https://arbeitssicherheit.nrw', label: 'arbeitssicherheitkoeln.de – Köln' },
+  { href: 'https://handsplus.de/', label: 'handsplus.de – Alle Leistungen' },
 ];
 
 export function Footer() {
@@ -23,13 +23,13 @@ export function Footer() {
           <p className="footer-title">Anbieter</p>
           <p>
             Betrieben von{' '}
-            <a href="https://www.handsplus.de/" target="_blank" rel="noopener noreferrer">
+            <a href="https://handsplus.de/" target="_blank" rel="noopener noreferrer">
               <strong>Health and Safety +</strong>
             </a>
             {' '}– Arbeitsschutz &amp; Brandschutz in NRW.{' '}
             <Link href="/beratung-handsplus">Beratung</Link>
             {' · '}
-            <a href="https://www.handsplus.de/" target="_blank" rel="noopener noreferrer">
+            <a href="https://handsplus.de/" target="_blank" rel="noopener noreferrer">
               www.handsplus.de
             </a>
           </p>
@@ -93,7 +93,7 @@ export function Footer() {
           </div>
           <p className="footer-copy">
             © {new Date().getFullYear()} arbeitsschutz-nrw.info – Ein Angebot von{' '}
-            <a href="https://www.handsplus.de/" target="_blank" rel="noopener noreferrer">
+            <a href="https://handsplus.de/" target="_blank" rel="noopener noreferrer">
               Health and Safety +
             </a>
           </p>

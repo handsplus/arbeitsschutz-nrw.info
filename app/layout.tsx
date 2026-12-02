@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     'Health and Safety Plus',
     'handsplus',
   ],
-  authors: [{ name: 'Health and Safety +', url: 'https://www.handsplus.de/' }],
+  authors: [{ name: 'Health and Safety +', url: 'https://handsplus.de/' }],
   creator: 'Health and Safety +',
   publisher: 'Health and Safety +',
   formatDetection: { telephone: false },

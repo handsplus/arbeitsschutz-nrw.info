@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
@@ -32,10 +32,10 @@ export default function ImpressumPage() {
           <br />
           Telefon: <a href="tel:+4915228261619">0152 282 61619</a>
           <br />
-          Kontakt: <a href="https://www.handsplus.de/kontakt" target="_blank" rel="noopener noreferrer">www.handsplus.de/kontakt</a>
+          Kontakt: <a href="https://handsplus.de/kontakt" target="_blank" rel="noopener noreferrer">handsplus.de/kontakt</a>
           <br />
           Vollständige Unternehmensangaben:{' '}
-          <a href="https://www.handsplus.de/impressum" target="_blank" rel="noopener noreferrer">
+          <a href="https://handsplus.de/impressum" target="_blank" rel="noopener noreferrer">
             Impressum auf handsplus.de
           </a>
         </p>
@@ -50,7 +50,7 @@ export default function ImpressumPage() {
           inhaltliche Aufarbeitung findet hier nicht statt. Zugleich weist es auf die
           Beratungsleistungen von Health and Safety + hin. Weitere
           Informationen zum Unternehmen und zu Leistungen:{' '}
-          <a href="https://www.handsplus.de/" target="_blank" rel="noopener noreferrer">
+          <a href="https://handsplus.de/" target="_blank" rel="noopener noreferrer">
             www.handsplus.de
           </a>
           .

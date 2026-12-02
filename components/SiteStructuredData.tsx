@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Schema.org JSON-LD für Suchmaschinen und KI-Systeme.
  * Explizite Abgrenzung: Publisher ist Health and Safety +, nicht die ASV NRW.
  */
@@ -25,10 +25,10 @@ const graph = [
     '@id': PUBLISHER_ID,
     name: 'Health and Safety +',
     alternateName: ['Handsplus', 'H&S+'],
-    url: 'https://www.handsplus.de/',
+    url: 'https://handsplus.de/',
     description:
       'Privates Beratungsunternehmen zu Arbeitsschutz, Brandschutz und Managementsystemen in NRW und bundesweit.',
-    sameAs: ['https://www.handsplus.de/'],
+    sameAs: ['https://handsplus.de/'],
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Barcelona-Allee 12',

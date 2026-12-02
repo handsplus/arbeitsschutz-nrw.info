@@ -1,6 +1,6 @@
-/* Team & Kontakt */
+﻿/* Team & Kontakt */
 Anbieter: Health and Safety +
-Web: https://www.handsplus.de/kontakt
+Web: https://handsplus.de/kontakt
 Standort: Köln, NRW
 
 /* Site */

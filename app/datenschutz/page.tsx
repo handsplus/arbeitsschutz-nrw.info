@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
@@ -27,7 +27,7 @@ export default function DatenschutzPage() {
           Verantwortlich für die Datenverarbeitung auf dieser Website im Sinne
           der DSGVO ist der Betreiber des Portals: <strong>Health and Safety +</strong>.
           Kontakt:{' '}
-          <a href="https://www.handsplus.de/kontakt" target="_blank" rel="noopener noreferrer">
+          <a href="https://handsplus.de/kontakt" target="_blank" rel="noopener noreferrer">
             www.handsplus.de/kontakt
           </a>
           ,{' '}

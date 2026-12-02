@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { HandsplusServiceGrid } from '@/components/HandsplusServiceGrid';
 import { pageMetadata } from '@/lib/seo';
 
@@ -58,7 +58,7 @@ export default function BeratungHandsplusPage() {
             </a>
           </div>
           <p className="handsplus-web">
-            <a href="https://www.handsplus.de/" target="_blank" rel="noopener noreferrer">
+            <a href="https://handsplus.de/" target="_blank" rel="noopener noreferrer">
               www.handsplus.de
             </a>
           </p>
@@ -69,7 +69,7 @@ export default function BeratungHandsplusPage() {
         <h2>Leistungen im Überblick</h2>
         <p>
           Entsprechend unserem Angebot auf{' '}
-          <a href="https://www.handsplus.de/leistungen" target="_blank" rel="noopener noreferrer">
+          <a href="https://handsplus.de/leistungen" target="_blank" rel="noopener noreferrer">
             handsplus.de
           </a>{' '}
           – hier die wichtigsten Bereiche mit direktem Link zu den Detailseiten:

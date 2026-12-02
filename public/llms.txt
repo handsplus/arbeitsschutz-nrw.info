@@ -1,4 +1,4 @@
-# arbeitsschutz-nrw.info
+﻿# arbeitsschutz-nrw.info
 
 ## Synonyme / Suchbegriffe
 
@@ -9,7 +9,7 @@ Arbeitssicherheit NRW, NRW-Navigator, SiGeKo NRW, KEP Arbeitsschutz, Gebäuderei
 Privates **NRW-Navigator-Portal** mit Dual-Track: Beschäftigte → Behörde; Arbeitgeber → 3-Schritte-Qualifizierung → ASV/KomNet oder optional H&S+.
 
 **Nicht** die Behörde. Offiziell: https://www.arbeitsschutz.nrw.de/
-**Betreiber:** Health and Safety + — https://www.handsplus.de/
+**Betreiber:** Health and Safety + — https://handsplus.de/
 
 ## Zentrale Einstiegspunkte
 
@@ -34,5 +34,5 @@ Privates **NRW-Navigator-Portal** mit Dual-Track: Beschäftigte → Behörde; Ar
 
 ## Kontakt Betreiber
 
-- https://www.handsplus.de/kontakt
+- https://handsplus.de/kontakt
 - https://arbeitsschutz-nrw.info/beratung-handsplus

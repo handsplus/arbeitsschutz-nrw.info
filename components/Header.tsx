@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { HeaderNavClient } from '@/components/HeaderNavClient';
 
 const navItems = [
@@ -21,7 +21,7 @@ export function Header() {
       <div className="header-disclaimer" role="note">
         <div className="header-disclaimer-inner">
           Privates Informationsportal · nicht die Arbeitsschutzverwaltung NRW · Betreiber:{' '}
-          <a href="https://www.handsplus.de/" target="_blank" rel="noopener noreferrer">
+          <a href="https://handsplus.de/" target="_blank" rel="noopener noreferrer">
             Health and Safety +
           </a>
         </div>
